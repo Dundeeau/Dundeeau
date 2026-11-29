@@ -86,10 +86,6 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dundeeau&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
 </p>
 
-## 📈 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dundeeau&theme=github-compact&hide_border=true&bg_color=0D1117&area=true" alt="GitHub activity graph" />
-
 ## 🐍 Contribution Snake
 
 <picture>
@@ -97,12 +93,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dundeeau/Dundeeau/output/github-contribution-grid-snake.svg" />
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Dundeeau/Dundeeau/output/github-contribution-grid-snake.svg" />
 </picture>
-
-## 🏆 GitHub Achievements
-
-<p>
-  <img src="https://github-profile-trophy.vercel.app?username=Dundeeau&theme=darkhub&no-frame=true&column=7&margin-w=8" alt="GitHub trophies" />
-</p>
 
 ---
 
