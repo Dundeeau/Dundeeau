@@ -20,21 +20,12 @@
 - 🔥 I like software that disappears — fast shells, quiet UIs, tools that just work
 - 🌐 Full-stack with a systems-first mindset: if it runs close to the metal, I'm interested
 - ⚙️ Currently deep in **Rust**, **TypeScript**, **C++** and **QML**
-- 🧩 I build dev tools, agents, and desktop experiences (Linux/Hyprland daily driver)
-- 📈 Learning in public — repos over resolutions
-
-## 🔭 Currently Working On
-
-- **[OpenShell](https://github.com/Dundeeau/OpenShell)** — a Rust shell
-- **[OpenMAIC](https://github.com/Dundeeau/OpenMAIC) & [openclaude](https://github.com/Dundeeau/openclaude)** — AI-driven engineering workflows
-- **[omanova](https://github.com/Dundeeau/omanova)** — QML desktop tooling
-- Agent activity visualizations & other Omarchy-flavoured experiments
+- 🧩 I build dev tools, agents, and desktop experiences
 
 ## 🌱 Currently Learning
 
 - Advanced Rust patterns and systems design
 - AI agents and tooling ergonomics
-- Anything that makes Linux desktop dev faster and nicer
 
 ## 🤝 Open To Collaborate On
 
@@ -64,12 +55,6 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,css" alt="Web" />
 </p>
 
-### 🖥️ Systems & Desktop
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,arch,bash" alt="Systems" />
-</p>
-
 ### 🛠️ Tools & Platforms
 
 <p>
@@ -95,12 +80,6 @@
 </picture>
 
 ---
-
-## ✍️ Dev Quote
-
-<p>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev quote" />
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Dundeeau&style=flat-square&color=7EE787" alt="Visit count" />
