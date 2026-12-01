@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Dundee</h1>
+
 
 <p align="center">
   <img src="assets/banner.jpg" alt="Dundee banner" width="800" />
