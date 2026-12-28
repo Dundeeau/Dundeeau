@@ -1,93 +1,30 @@
-
-
 <p align="center">
   <img src="assets/banner.jpg" alt="Dundee banner" width="800" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=7EE787&center=true&vCenter=true&width=650&lines=Just+a+noob+trying+to+get+off+the+tools+;building+things+that+build+things;systems+code+%2F+web+%2F+shells+%2F+agents" alt="Typing animation" /></a>
-</p>
+I build software that disappears — fast shells, quiet UIs, tools that get out of the way.
+That pulls me toward the systems end of full-stack: Rust and C++ near the metal,
+QML and TypeScript where it meets people, and agents that make the terminal feel effortless.
+
+These days that means dev tools and desktop experiences on Linux (Arch, Hyprland, Qt),
+and more time than I'd admit in Rust's type system.
+
+Most of what I build is still in the dark — if you're working on shells,
+terminal/desktop UX, or open-source AI tooling, [say hi](mailto:dundeeau@proton.me).
+Good collisions welcome.
 
 <p align="center">
-  <a href="https://github.com/Dundeeau"><img src="https://img.shields.io/badge/GitHub-Dundeeau-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:dundeeau@proton.me"><img src="https://img.shields.io/badge/Email-Say%20hi-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:dundeeau@proton.me"><img src="https://img.shields.io/badge/-say%20hi-8B89CC?style=flat-square&logo=protonmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## 🧠 About Me
-
-- 🔥 I like software that disappears — fast shells, quiet UIs, tools that just work
-- 🌐 Full-stack with a systems-first mindset: if it runs close to the metal, I'm interested
-- ⚙️ Currently deep in **Rust**, **TypeScript**, **C++** and **QML**
-- 🧩 I build dev tools, agents, and desktop experiences
-
-## 🌱 Currently Learning
-
-- Advanced Rust patterns and systems design
-- AI agents and tooling ergonomics
-
-## 🤝 Open To Collaborate On
-
-- Dev tools, shells, and terminal/desktop UX
-- Open-source AI tooling
-- Anything Rust, QML, or systems-flavoured
-
-## 💬 Ask Me About
-
-- Linux desktop development (Arch, Hyprland, Qt/QML)
-- Rust for CLI and shell tooling
-- TypeScript/React full-stack
-
----
-
-## 💻 Tech Stack
-
-### 🧠 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,ts,cpp,py,js" alt="Languages" />
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Dundeeau&show_icons=true&hide_border=true&bg_color=00000000&title_color=7EE787&icon_color=7EE787&text_color=C9D1D9&hide=issues,contribs" alt="GitHub stats" />
 </p>
-
-### 🌐 Web & Full-Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,css" alt="Web" />
-</p>
-
-### 🛠️ Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,githubactions,docker,vscode" alt="Tools" />
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dundeeau&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Dundeeau&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dundeeau&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
-</p>
-
-## 🐍 Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dundeeau/Dundeeau/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dundeeau/Dundeeau/output/snake.svg" />
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Dundeeau/Dundeeau/output/snake.svg" />
 </picture>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dundeeau&style=flat-square&color=7EE787" alt="Visit count" />
-</p>
-
----
-
-## ⚡ Philosophy
-
-> Tools should get out of the way.
-> Build the thing, then build the thing that builds the thing.
